@@ -1,0 +1,21 @@
+node_modules/
+dist/
+target/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.secret
+.stellar/
+.DS_Store
+
+contracts/**/test_snapshots/
+
+.local-testnet-*.mjs
+.stellar-testnet/
+
+# Next.js generated output
+.next/
+next-env.d.ts
+*.tsbuildinfo

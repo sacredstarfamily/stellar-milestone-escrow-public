@@ -1,0 +1,27 @@
+{
+  "contractId": "CAEOYRHNVFKNDF4SJWUGOBIXGLTFBLRE7L44IHIXKFWMVZCNNL7474KN",
+  "readAccount": "GDFVPSNMOLZUWUK7D7TTSDF3DUVNTJRRUSHUBAQT746V4SOAPI7WUXEU",
+  "demoId": "1",
+  "demoReceipts": [
+    {
+      "action": "upload",
+      "hash": "858a13e5bea27cb5f359c7a9b86f1986b6746724ce18be67aff79ad5dd1f7372"
+    },
+    {
+      "action": "deploy",
+      "hash": "09f55e3da3a02bba25bf801e0d00dab5f7d966daf82e9dc04549ad68a229a670"
+    },
+    {
+      "action": "demo fund",
+      "hash": "853684170fd897008f29f08a19902827c833f6499f538048a31847f06fdc7d5e"
+    },
+    {
+      "action": "demo submit",
+      "hash": "0addf3776ce0feac5f5997bc549ed9d480c3f59d9746b1b611384f5dd6aa473f"
+    },
+    {
+      "action": "demo release",
+      "hash": "3f984187b6ad1f5e91d0f2368771208dcd15c13caeeb572c9fc024a45be35bb8"
+    }
+  ]
+}

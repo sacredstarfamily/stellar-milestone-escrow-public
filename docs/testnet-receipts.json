@@ -1,0 +1,54 @@
+{
+  "network": "testnet",
+  "wasmHash": "3e9bb762163c1967d05ed50a47aed3ba9602f6c30a66cb768f7c1c971e62deaa",
+  "payer": "GDFVPSNMOLZUWUK7D7TTSDF3DUVNTJRRUSHUBAQT746V4SOAPI7WUXEU",
+  "payee": "GDYCWZCMSDMRGP3427YWAF7AINYRJH4RRRSP5QFOSBUHIUZ2FHGIQXQX",
+  "receipts": [
+    {
+      "action": "upload",
+      "hash": "858a13e5bea27cb5f359c7a9b86f1986b6746724ce18be67aff79ad5dd1f7372",
+      "status": "SUCCESS",
+      "ledger": 6393183
+    },
+    {
+      "action": "deploy",
+      "hash": "09f55e3da3a02bba25bf801e0d00dab5f7d966daf82e9dc04549ad68a229a670",
+      "status": "SUCCESS",
+      "ledger": 6393184
+    },
+    {
+      "action": "demo fund",
+      "hash": "853684170fd897008f29f08a19902827c833f6499f538048a31847f06fdc7d5e",
+      "status": "SUCCESS",
+      "ledger": 6393185
+    },
+    {
+      "action": "demo submit",
+      "hash": "0addf3776ce0feac5f5997bc549ed9d480c3f59d9746b1b611384f5dd6aa473f",
+      "status": "SUCCESS",
+      "ledger": 6393188
+    },
+    {
+      "action": "demo release",
+      "hash": "3f984187b6ad1f5e91d0f2368771208dcd15c13caeeb572c9fc024a45be35bb8",
+      "status": "SUCCESS",
+      "ledger": 6393189
+    }
+  ],
+  "contractId": "CAEOYRHNVFKNDF4SJWUGOBIXGLTFBLRE7L44IHIXKFWMVZCNNL7474KN",
+  "initialBalance": "0",
+  "demoId": "1",
+  "fundedBalance": "10000000",
+  "finalState": {
+    "amount": "10000000",
+    "deadline": "1797993181",
+    "id": "1",
+    "payee": "GDYCWZCMSDMRGP3427YWAF7AINYRJH4RRRSP5QFOSBUHIUZ2FHGIQXQX",
+    "payer": "GDFVPSNMOLZUWUK7D7TTSDF3DUVNTJRRUSHUBAQT746V4SOAPI7WUXEU",
+    "state": [
+      "Released"
+    ]
+  },
+  "finalBalance": "0",
+  "duplicateReleaseRejected": true
+}
